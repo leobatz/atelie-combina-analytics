@@ -4,7 +4,7 @@ import app from "./app.js";
 import database from "./config/database.js";
 
 // Registra os models e relacionamentos antes da sincronização.
-import "./models/Relacionamentos.js";
+import "./models/relacionamentos.js";
 
 const PORT = process.env.PORT || 3000;
 

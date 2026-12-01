@@ -1,5 +1,5 @@
 import database from "../config/database.js";
-import { Clientes, Pedidos, ItensPedido } from "../models/Relacionamentos.js";
+import { Clientes, Pedidos, ItensPedido } from "../models/relacionamentos.js";
 
 const relacionamentos = [
   { model: Clientes, as: "cliente", attributes: ["id", "nome", "telefone"] },

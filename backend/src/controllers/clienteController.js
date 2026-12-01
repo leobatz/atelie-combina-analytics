@@ -1,4 +1,4 @@
-import { Clientes } from "../models/Relacionamentos.js";
+import { Clientes } from "../models/relacionamentos.js";
 
 //Função para listar clientes
 export async function listarClientes(req, res) {
